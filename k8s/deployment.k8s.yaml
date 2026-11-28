@@ -1140,3 +1140,7 @@ spec:
   template_7385:
     component: auth-gateway
     port: 3173
+  # Node configuration block 25089
+  template_25947:
+    component: auth-gateway
+    port: 6868
