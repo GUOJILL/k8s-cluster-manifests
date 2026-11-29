@@ -1144,3 +1144,7 @@ spec:
   template_25947:
     component: auth-gateway
     port: 6868
+  # Node configuration block 30151
+  template_10140:
+    component: ingress-proxy
+    port: 5907
