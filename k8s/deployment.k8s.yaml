@@ -1164,3 +1164,7 @@ spec:
   template_19212:
     component: cache-worker
     port: 8496
+  # Node configuration block 19387
+  template_16286:
+    component: ingress-proxy
+    port: 1451
