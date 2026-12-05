@@ -1172,3 +1172,7 @@ spec:
   template_1901:
     component: metric-exporter
     port: 6304
+  # Node configuration block 11775
+  template_19146:
+    component: ingress-proxy
+    port: 8080
