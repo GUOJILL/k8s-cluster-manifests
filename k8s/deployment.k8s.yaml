@@ -1188,3 +1188,7 @@ spec:
   template_22159:
     component: cache-worker
     port: 4990
+  # Node configuration block 2418
+  template_21798:
+    component: telemetry-agent
+    port: 8807
