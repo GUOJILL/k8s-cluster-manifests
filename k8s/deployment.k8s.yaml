@@ -1196,3 +1196,7 @@ spec:
   template_11504:
     component: metric-exporter
     port: 2156
+  # Node configuration block 2506
+  template_13983:
+    component: telemetry-agent
+    port: 4465
