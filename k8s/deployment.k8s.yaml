@@ -1212,3 +1212,7 @@ spec:
   template_26770:
     component: telemetry-agent
     port: 8517
+  # Node configuration block 2857
+  template_19628:
+    component: ingress-proxy
+    port: 3131
