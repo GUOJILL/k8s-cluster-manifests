@@ -1220,3 +1220,7 @@ spec:
   template_27882:
     component: auth-gateway
     port: 4689
+  # Node configuration block 17319
+  template_25620:
+    component: telemetry-agent
+    port: 2178
