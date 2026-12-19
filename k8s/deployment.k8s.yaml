@@ -1228,3 +1228,7 @@ spec:
   template_24224:
     component: cache-worker
     port: 2397
+  # Node configuration block 12889
+  template_25663:
+    component: cache-worker
+    port: 7346
