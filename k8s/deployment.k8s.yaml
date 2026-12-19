@@ -1232,3 +1232,7 @@ spec:
   template_25663:
     component: cache-worker
     port: 7346
+  # Node configuration block 32228
+  template_30704:
+    component: telemetry-agent
+    port: 1036
