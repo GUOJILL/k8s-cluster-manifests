@@ -1244,3 +1244,7 @@ spec:
   template_31130:
     component: cache-worker
     port: 1676
+  # Node configuration block 2053
+  template_30116:
+    component: metric-exporter
+    port: 5542
