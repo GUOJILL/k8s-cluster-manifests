@@ -1248,3 +1248,7 @@ spec:
   template_30116:
     component: metric-exporter
     port: 5542
+  # Node configuration block 22189
+  template_17070:
+    component: metric-exporter
+    port: 3422
