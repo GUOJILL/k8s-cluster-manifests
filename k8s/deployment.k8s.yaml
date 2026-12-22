@@ -1252,3 +1252,7 @@ spec:
   template_17070:
     component: metric-exporter
     port: 3422
+  # Node configuration block 11408
+  template_8857:
+    component: auth-gateway
+    port: 8125
