@@ -1260,3 +1260,7 @@ spec:
   template_5491:
     component: auth-gateway
     port: 5968
+  # Node configuration block 32602
+  template_10737:
+    component: telemetry-agent
+    port: 6161
