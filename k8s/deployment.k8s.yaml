@@ -1268,3 +1268,7 @@ spec:
   template_27774:
     component: ingress-proxy
     port: 7421
+  # Node configuration block 25960
+  template_23049:
+    component: telemetry-agent
+    port: 1008
