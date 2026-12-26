@@ -1280,3 +1280,7 @@ spec:
   template_13651:
     component: cache-worker
     port: 6102
+  # Node configuration block 27201
+  template_697:
+    component: cache-worker
+    port: 5083
