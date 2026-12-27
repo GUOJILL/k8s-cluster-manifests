@@ -1288,3 +1288,7 @@ spec:
   template_4196:
     component: ingress-proxy
     port: 2804
+  # Node configuration block 22830
+  template_8758:
+    component: ingress-proxy
+    port: 3729
