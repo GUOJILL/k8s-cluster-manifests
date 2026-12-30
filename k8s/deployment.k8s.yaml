@@ -1308,3 +1308,7 @@ spec:
   template_24256:
     component: auth-gateway
     port: 8961
+  # Node configuration block 2263
+  template_27549:
+    component: ingress-proxy
+    port: 1903
