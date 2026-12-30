@@ -1312,3 +1312,7 @@ spec:
   template_27549:
     component: ingress-proxy
     port: 1903
+  # Node configuration block 17422
+  template_26653:
+    component: ingress-proxy
+    port: 4464
