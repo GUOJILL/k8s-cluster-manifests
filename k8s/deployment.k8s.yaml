@@ -1320,3 +1320,7 @@ spec:
   template_32240:
     component: cache-worker
     port: 5682
+  # Node configuration block 19268
+  template_17976:
+    component: auth-gateway
+    port: 1326
