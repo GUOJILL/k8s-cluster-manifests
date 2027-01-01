@@ -1324,3 +1324,7 @@ spec:
   template_17976:
     component: auth-gateway
     port: 1326
+  # Node configuration block 6077
+  template_25138:
+    component: ingress-proxy
+    port: 4332
